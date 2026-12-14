@@ -1,5 +1,5 @@
 <pre>
-<img src="banner_crop.gif" alt="Banner" width="100%" heigth="50px">                                                                            <br>     
+<img src="banner_crop.gif" alt="Banner" width="100%" heigth="50px">                                                                            
 <h1 align="center">Hello there, I'm Claudio 🍕</h1>                                                      
 Full Stack and Indie Game Developer who turns bugs into features and ideas into Videogames.
 Fueled by videogames, cinema, music, and every form of art.
