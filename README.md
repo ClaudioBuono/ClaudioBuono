@@ -1,22 +1,23 @@
 <pre>
-                                                                                                                                                                
-Full stack and indie game developer who turns bugs into features and ideas into videogames.
+<img src="banner_crop.gif" alt="Banner" width="100%" heigth="50px">                                                                            <br>     
+<h1 align="center">Hello there, I'm Claudio 🍕</h1>                                                      
+Full Stack and Indie Game Developer who turns bugs into features and ideas into Videogames.
 Fueled by videogames, cinema, music, and every form of art.
 
 --------------
-Contacts
+<b>Contacts</b>
 
 » Email      → <a href="claudio.buono17@gmail.com">claudio.buono17@gmail.com</a>
 » Linkedin   → <a href="https://www.linkedin.com/in/claudio-buono/">ClaudioBuono</a>
                                                                         
 --------------
-Education
+<b>Education</b>
 
 » MSc Software Engineering & IT Management (LM-18), <a href="https://corsi.unisa.it/informatica-magistrale/en/home">UniSa</a>: in progress
 » BSc Computer Science (L-31), <a href="https://corsi.unisa.it/INFORMATICA/en/home">UniSa</a>: graduated 2024
 
 --------------
-Skills & Tools
+<b>Skills & Tools</b>
 
 » Game Dev:   Godot, Unity, GDScript, C#
 » Frontend:   React, TypeScript, JavaScript, Tailwind CSS
