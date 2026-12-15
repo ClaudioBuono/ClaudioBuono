@@ -30,5 +30,5 @@ I like ideas that keep me up at night, games that stick with you, and any form o
 
 ━━━━━━━━━━━━━━
 
-Let it happen'! <img src="parrot.gif" alt="parrot" width="25px">
+Let it happen'! <img src="parrot.gif" alt="parrot" width="25px" align="absmiddle">
 </pre>
