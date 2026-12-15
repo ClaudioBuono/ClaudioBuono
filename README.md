@@ -29,7 +29,5 @@ I like ideas that keep me up at night, games that stick with you, and any form o
 » Tools:      Git, Docker, Figma
 
 ━━━━━━━━━━━━━━
-
-
-<div align="left"><samp>Let it happen'!</samp> <img src="parrot.gif" alt="parrot" width="25" ></div>
-</pre>
+<img src="parrot.gif" alt="parrot" width="45px">
+Let it happen! 
